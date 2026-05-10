@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/*.duckdb
+data/raw/
+.DS_Store
+.idea/
+.vscode/
+*.log
+data/transcripts/
+models/
+results/
